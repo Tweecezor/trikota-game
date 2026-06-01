@@ -1,0 +1,22 @@
+[
+  { "id": 1, "type": "find-shape", "prompt": "Найди круг!", "category": "shapes", "options": ["circle", "square", "triangle"], "correct": "circle" },
+  { "id": 2, "type": "find-shape", "prompt": "Где квадрат?", "category": "shapes", "options": ["square", "circle", "heart"], "correct": "square" },
+  { "id": 3, "type": "find-shape", "prompt": "Найди треугольник!", "category": "shapes", "options": ["triangle", "circle", "square"], "correct": "triangle" },
+  { "id": 4, "type": "find-shape", "prompt": "Где сердечко?", "category": "shapes", "options": ["heart", "star", "circle"], "correct": "heart" },
+  { "id": 5, "type": "find-shape", "prompt": "Найди звёздочку!", "category": "shapes", "options": ["star", "heart", "diamond"], "correct": "star" },
+  { "id": 6, "type": "find-shape", "prompt": "Где ромбик?", "category": "shapes", "options": ["diamond", "square", "triangle"], "correct": "diamond" },
+  { "id": 7, "type": "find-shape", "prompt": "Найди круг!", "category": "shapes", "options": ["circle", "heart", "star"], "correct": "circle" },
+  { "id": 8, "type": "find-shape", "prompt": "Где квадрат?", "category": "shapes", "options": ["square", "triangle", "diamond"], "correct": "square" },
+  { "id": 9, "type": "find-shape", "prompt": "Найди треугольник!", "category": "shapes", "options": ["triangle", "heart", "circle"], "correct": "triangle" },
+  { "id": 10, "type": "find-shape", "prompt": "Где сердечко?", "category": "shapes", "options": ["heart", "diamond", "square"], "correct": "heart" },
+  { "id": 11, "type": "find-shape", "prompt": "Найди звёздочку!", "category": "shapes", "options": ["star", "circle", "triangle"], "correct": "star" },
+  { "id": 12, "type": "find-shape", "prompt": "Где ромбик?", "category": "shapes", "options": ["diamond", "heart", "circle"], "correct": "diamond" },
+  { "id": 13, "type": "find-shape", "prompt": "Найди круг!", "category": "shapes", "options": ["circle", "square", "triangle", "heart"], "correct": "circle" },
+  { "id": 14, "type": "find-shape", "prompt": "Где квадрат?", "category": "shapes", "options": ["square", "circle", "star", "diamond"], "correct": "square" },
+  { "id": 15, "type": "find-shape", "prompt": "Найди треугольник!", "category": "shapes", "options": ["triangle", "square", "heart", "star"], "correct": "triangle" },
+  { "id": 16, "type": "find-shape", "prompt": "Где сердечко?", "category": "shapes", "options": ["heart", "circle", "diamond", "triangle"], "correct": "heart" },
+  { "id": 17, "type": "find-shape", "prompt": "Найди звёздочку!", "category": "shapes", "options": ["star", "diamond", "square", "circle"], "correct": "star" },
+  { "id": 18, "type": "find-shape", "prompt": "Где ромбик?", "category": "shapes", "options": ["diamond", "triangle", "heart", "star"], "correct": "diamond" },
+  { "id": 19, "type": "find-shape", "prompt": "Найди круг!", "category": "shapes", "options": ["circle", "diamond", "star", "square"], "correct": "circle" },
+  { "id": 20, "type": "find-shape", "prompt": "Где треугольник?", "category": "shapes", "options": ["triangle", "circle", "square", "heart"], "correct": "triangle" }
+]

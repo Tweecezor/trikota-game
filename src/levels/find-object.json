@@ -1,0 +1,22 @@
+[
+  { "id": 1, "type": "find-object", "prompt": "Где яблоко?", "options": ["apple", "ball", "car"], "correct": "apple" },
+  { "id": 2, "type": "find-object", "prompt": "Где мячик?", "options": ["ball", "cup", "book"], "correct": "ball" },
+  { "id": 3, "type": "find-object", "prompt": "Где машинка?", "options": ["car", "house", "key"], "correct": "car" },
+  { "id": 4, "type": "find-object", "prompt": "Найди банан!", "options": ["banana", "apple", "cup"], "correct": "banana" },
+  { "id": 5, "type": "find-object", "prompt": "Где кошечка?", "options": ["cat", "dog", "duck"], "correct": "cat" },
+  { "id": 6, "type": "find-object", "prompt": "Найди собачку!", "options": ["dog", "frog", "bird", "pig"], "correct": "dog" },
+  { "id": 7, "type": "find-object", "prompt": "Где солнышко?", "options": ["sun", "star", "flower"], "correct": "sun" },
+  { "id": 8, "type": "find-object", "prompt": "Найди цветочек!", "options": ["flower", "hat", "shoe"], "correct": "flower" },
+  { "id": 9, "type": "find-object", "prompt": "Где мишка?", "options": ["teddy", "robot", "train"], "correct": "teddy" },
+  { "id": 10, "type": "find-object", "prompt": "Найди поезд!", "options": ["train", "drum", "blocks", "doll"], "correct": "train" },
+  { "id": 11, "type": "find-object", "prompt": "Где чашка?", "options": ["cup", "book", "clock"], "correct": "cup" },
+  { "id": 12, "type": "find-object", "prompt": "Найди книжку!", "options": ["book", "key", "umbrella"], "correct": "book" },
+  { "id": 13, "type": "find-object", "prompt": "Где клубничка?", "options": ["strawberry", "lemon", "pear"], "correct": "strawberry" },
+  { "id": 14, "type": "find-object", "prompt": "Найди виноград!", "options": ["grapes", "orange", "cherry", "peach"], "correct": "grapes" },
+  { "id": 15, "type": "find-object", "prompt": "Где уточка?", "options": ["duck", "pig", "cow"], "correct": "duck" },
+  { "id": 16, "type": "find-object", "prompt": "Найди зайку!", "options": ["rabbit", "bear", "fox"], "correct": "rabbit" },
+  { "id": 17, "type": "find-object", "prompt": "Где звёздочка?", "options": ["star", "heart", "circle"], "correct": "star" },
+  { "id": 18, "type": "find-object", "prompt": "Найди шляпу!", "options": ["hat", "shoe", "umbrella", "clock"], "correct": "hat" },
+  { "id": 19, "type": "find-object", "prompt": "Где арбуз?", "options": ["watermelon", "peach", "pineapple"], "correct": "watermelon" },
+  { "id": 20, "type": "find-object", "prompt": "Найди робота!", "options": ["robot", "doll", "drum"], "correct": "robot" }
+]

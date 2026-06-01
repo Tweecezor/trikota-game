@@ -1,0 +1,22 @@
+[
+  { "id": 1, "type": "find-fruit", "prompt": "Найди яблоко!", "category": "fruits", "options": ["apple", "banana", "grapes"], "correct": "apple" },
+  { "id": 2, "type": "find-fruit", "prompt": "Где банан?", "category": "fruits", "options": ["banana", "apple", "orange"], "correct": "banana" },
+  { "id": 3, "type": "find-fruit", "prompt": "Найди виноград!", "category": "fruits", "options": ["grapes", "cherry", "pear"], "correct": "grapes" },
+  { "id": 4, "type": "find-fruit", "prompt": "Где апельсин?", "category": "fruits", "options": ["orange", "lemon", "apple"], "correct": "orange" },
+  { "id": 5, "type": "find-fruit", "prompt": "Найди клубнику!", "category": "fruits", "options": ["strawberry", "cherry", "banana"], "correct": "strawberry" },
+  { "id": 6, "type": "find-fruit", "prompt": "Где арбуз?", "category": "fruits", "options": ["watermelon", "peach", "pear"], "correct": "watermelon" },
+  { "id": 7, "type": "find-fruit", "prompt": "Найди грушу!", "category": "fruits", "options": ["pear", "apple", "lemon"], "correct": "pear" },
+  { "id": 8, "type": "find-fruit", "prompt": "Где вишенку?", "category": "fruits", "options": ["cherry", "strawberry", "grapes"], "correct": "cherry" },
+  { "id": 9, "type": "find-fruit", "prompt": "Найди лимон!", "category": "fruits", "options": ["lemon", "orange", "pear"], "correct": "lemon" },
+  { "id": 10, "type": "find-fruit", "prompt": "Где персик?", "category": "fruits", "options": ["peach", "apple", "watermelon"], "correct": "peach" },
+  { "id": 11, "type": "find-fruit", "prompt": "Найди ананас!", "category": "fruits", "options": ["pineapple", "banana", "orange"], "correct": "pineapple" },
+  { "id": 12, "type": "find-fruit", "prompt": "Где яблоко?", "category": "fruits", "options": ["apple", "pear", "peach", "lemon"], "correct": "apple" },
+  { "id": 13, "type": "find-fruit", "prompt": "Найди банан!", "category": "fruits", "options": ["banana", "pineapple", "cherry", "grapes"], "correct": "banana" },
+  { "id": 14, "type": "find-fruit", "prompt": "Где клубнику?", "category": "fruits", "options": ["strawberry", "cherry", "watermelon", "apple"], "correct": "strawberry" },
+  { "id": 15, "type": "find-fruit", "prompt": "Найди арбуз!", "category": "fruits", "options": ["watermelon", "orange", "grapes", "peach"], "correct": "watermelon" },
+  { "id": 16, "type": "find-fruit", "prompt": "Где виноград?", "category": "fruits", "options": ["grapes", "cherry", "strawberry", "banana"], "correct": "grapes" },
+  { "id": 17, "type": "find-fruit", "prompt": "Найди апельсин!", "category": "fruits", "options": ["orange", "lemon", "peach", "apple"], "correct": "orange" },
+  { "id": 18, "type": "find-fruit", "prompt": "Где грушу?", "category": "fruits", "options": ["pear", "apple", "pineapple", "lemon"], "correct": "pear" },
+  { "id": 19, "type": "find-fruit", "prompt": "Найди лимон!", "category": "fruits", "options": ["lemon", "orange", "banana", "pear"], "correct": "lemon" },
+  { "id": 20, "type": "find-fruit", "prompt": "Где ананас?", "category": "fruits", "options": ["pineapple", "watermelon", "peach", "cherry"], "correct": "pineapple" }
+]

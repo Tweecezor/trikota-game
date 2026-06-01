@@ -1,0 +1,22 @@
+[
+  { "id": 1, "type": "coloring", "prompt": "Раскрась яблоко!", "outline": "apple", "palette": ["red", "green", "yellow", "brown", "orange", "pink"] },
+  { "id": 2, "type": "coloring", "prompt": "Раскрась солнышко!", "outline": "sun", "palette": ["yellow", "orange", "red", "pink", "lightblue", "purple"] },
+  { "id": 3, "type": "coloring", "prompt": "Раскрась цветочек!", "outline": "flower", "palette": ["pink", "red", "yellow", "purple", "green", "orange"] },
+  { "id": 4, "type": "coloring", "prompt": "Раскрась домик!", "outline": "house", "palette": ["red", "blue", "yellow", "green", "brown", "orange"] },
+  { "id": 5, "type": "coloring", "prompt": "Раскрась кошечку!", "outline": "cat", "palette": ["orange", "brown", "yellow", "pink", "black", "white"] },
+  { "id": 6, "type": "coloring", "prompt": "Раскрась собачку!", "outline": "dog", "palette": ["brown", "yellow", "black", "white", "orange", "pink"] },
+  { "id": 7, "type": "coloring", "prompt": "Раскрась звёздочку!", "outline": "star", "palette": ["yellow", "orange", "red", "blue", "purple", "pink"] },
+  { "id": 8, "type": "coloring", "prompt": "Раскрась сердечко!", "outline": "heart", "palette": ["red", "pink", "purple", "orange", "yellow", "blue"] },
+  { "id": 9, "type": "coloring", "prompt": "Раскрась машинку!", "outline": "car", "palette": ["red", "blue", "green", "yellow", "black", "orange"] },
+  { "id": 10, "type": "coloring", "prompt": "Раскрась мячик!", "outline": "ball", "palette": ["red", "blue", "green", "yellow", "purple", "pink"] },
+  { "id": 11, "type": "coloring", "prompt": "Раскрась банан!", "outline": "banana", "palette": ["yellow", "green", "brown", "orange", "red", "pink"] },
+  { "id": 12, "type": "coloring", "prompt": "Раскрась мишку!", "outline": "teddy", "palette": ["brown", "yellow", "orange", "pink", "red", "black"] },
+  { "id": 13, "type": "coloring", "prompt": "Раскрась уточку!", "outline": "duck", "palette": ["yellow", "orange", "brown", "white", "green", "blue"] },
+  { "id": 14, "type": "coloring", "prompt": "Раскрась лягушку!", "outline": "frog", "palette": ["green", "yellow", "brown", "lightblue", "orange", "pink"] },
+  { "id": 15, "type": "coloring", "prompt": "Раскрась лису!", "outline": "fox", "palette": ["orange", "brown", "white", "yellow", "red", "black"] },
+  { "id": 16, "type": "coloring", "prompt": "Раскрась зайку!", "outline": "rabbit", "palette": ["white", "pink", "brown", "yellow", "lightblue", "purple"] },
+  { "id": 17, "type": "coloring", "prompt": "Раскрась робота!", "outline": "robot", "palette": ["blue", "red", "green", "yellow", "lightblue", "purple"] },
+  { "id": 18, "type": "coloring", "prompt": "Раскрась поезд!", "outline": "train", "palette": ["red", "blue", "green", "yellow", "black", "orange"] },
+  { "id": 19, "type": "coloring", "prompt": "Раскрась чашку!", "outline": "cup", "palette": ["red", "blue", "green", "yellow", "pink", "purple"] },
+  { "id": 20, "type": "coloring", "prompt": "Раскрась зонтик!", "outline": "umbrella", "palette": ["red", "blue", "green", "yellow", "purple", "pink"] }
+]

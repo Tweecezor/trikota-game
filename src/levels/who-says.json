@@ -1,0 +1,22 @@
+[
+  { "id": 1, "type": "who-says", "prompt": "Кто говорит «мяу-мяу»?", "category": "animals", "options": ["cat", "dog", "cow"], "correct": "cat" },
+  { "id": 2, "type": "who-says", "prompt": "Кто говорит «гав-гав»?", "category": "animals", "options": ["dog", "cat", "duck"], "correct": "dog" },
+  { "id": 3, "type": "who-says", "prompt": "Кто говорит «му-у-у»?", "category": "animals", "options": ["cow", "pig", "horse"], "correct": "cow" },
+  { "id": 4, "type": "who-says", "prompt": "Кто говорит «хрю-хрю»?", "category": "animals", "options": ["pig", "cow", "sheep"], "correct": "pig" },
+  { "id": 5, "type": "who-says", "prompt": "Кто говорит «кря-кря»?", "category": "animals", "options": ["duck", "bird", "frog"], "correct": "duck" },
+  { "id": 6, "type": "who-says", "prompt": "Кто говорит «ква-ква»?", "category": "animals", "options": ["frog", "duck", "cat"], "correct": "frog" },
+  { "id": 7, "type": "who-says", "prompt": "Кто говорит «чик-чирик»?", "category": "animals", "options": ["bird", "duck", "frog"], "correct": "bird" },
+  { "id": 8, "type": "who-says", "prompt": "Кто говорит «и-го-го»?", "category": "animals", "options": ["horse", "cow", "pig"], "correct": "horse" },
+  { "id": 9, "type": "who-says", "prompt": "Кто говорит «бе-е-е»?", "category": "animals", "options": ["sheep", "cow", "horse"], "correct": "sheep" },
+  { "id": 10, "type": "who-says", "prompt": "Кто говорит «мяу-мяу»?", "category": "animals", "options": ["cat", "fox", "rabbit"], "correct": "cat" },
+  { "id": 11, "type": "who-says", "prompt": "Кто говорит «гав-гав»?", "category": "animals", "options": ["dog", "cow", "bird"], "correct": "dog" },
+  { "id": 12, "type": "who-says", "prompt": "Кто говорит «кря-кря»?", "category": "animals", "options": ["duck", "frog", "cat"], "correct": "duck" },
+  { "id": 13, "type": "who-says", "prompt": "Кто говорит «му-у-у»?", "category": "animals", "options": ["cow", "horse", "sheep", "pig"], "correct": "cow" },
+  { "id": 14, "type": "who-says", "prompt": "Кто говорит «хрю-хрю»?", "category": "animals", "options": ["pig", "cow", "dog", "duck"], "correct": "pig" },
+  { "id": 15, "type": "who-says", "prompt": "Кто говорит «ква-ква»?", "category": "animals", "options": ["frog", "duck", "bird", "cat"], "correct": "frog" },
+  { "id": 16, "type": "who-says", "prompt": "Кто говорит «и-го-го»?", "category": "animals", "options": ["horse", "cow", "pig", "sheep"], "correct": "horse" },
+  { "id": 17, "type": "who-says", "prompt": "Кто говорит «бе-е-е»?", "category": "animals", "options": ["sheep", "pig", "cow", "horse"], "correct": "sheep" },
+  { "id": 18, "type": "who-says", "prompt": "Кто говорит «чик-чирик»?", "category": "animals", "options": ["bird", "frog", "duck", "cat"], "correct": "bird" },
+  { "id": 19, "type": "who-says", "prompt": "Кто говорит «мяу-мяу»?", "category": "animals", "options": ["cat", "dog", "fox", "rabbit"], "correct": "cat" },
+  { "id": 20, "type": "who-says", "prompt": "Кто говорит «гав-гав»?", "category": "animals", "options": ["dog", "cat", "cow", "duck"], "correct": "dog" }
+]

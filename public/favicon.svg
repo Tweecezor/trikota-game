@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#FFD23F"/>
+  <!-- мордочка котёнка-плейсхолдер (замени на официальный логотип) -->
+  <g transform="translate(32 34)">
+    <path d="M-18-14 L-9-2 A18 18 0 0 1 9-2 L18-14 L13 6 A18 16 0 0 1 -13 6 Z" fill="#FF8A3D"/>
+    <circle cx="-7" cy="0" r="2.6" fill="#222"/>
+    <circle cx="7" cy="0" r="2.6" fill="#222"/>
+    <path d="M-3 6 q3 3 6 0" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M0 2 l-2 3 h4 z" fill="#E85D75"/>
+  </g>
+</svg>

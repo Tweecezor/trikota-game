@@ -1,0 +1,22 @@
+[
+  { "id": 1, "type": "big-small", "prompt": "Где большой?", "item": "apple", "correct": "big" },
+  { "id": 2, "type": "big-small", "prompt": "Где маленький?", "item": "ball", "correct": "small" },
+  { "id": 3, "type": "big-small", "prompt": "Покажи большой!", "item": "car", "correct": "big" },
+  { "id": 4, "type": "big-small", "prompt": "Покажи маленький!", "item": "cat", "correct": "small" },
+  { "id": 5, "type": "big-small", "prompt": "Где большой?", "item": "dog", "correct": "big" },
+  { "id": 6, "type": "big-small", "prompt": "Где маленький?", "item": "sun", "correct": "small" },
+  { "id": 7, "type": "big-small", "prompt": "Где большой?", "item": "flower", "correct": "big" },
+  { "id": 8, "type": "big-small", "prompt": "Где маленький?", "item": "teddy", "correct": "small" },
+  { "id": 9, "type": "big-small", "prompt": "Покажи большой!", "item": "banana", "correct": "big" },
+  { "id": 10, "type": "big-small", "prompt": "Покажи маленький!", "item": "star", "correct": "small" },
+  { "id": 11, "type": "big-small", "prompt": "Где большой?", "item": "house", "correct": "big" },
+  { "id": 12, "type": "big-small", "prompt": "Где маленький?", "item": "cup", "correct": "small" },
+  { "id": 13, "type": "big-small", "prompt": "Где большой?", "item": "bear", "correct": "big" },
+  { "id": 14, "type": "big-small", "prompt": "Где маленький?", "item": "duck", "correct": "small" },
+  { "id": 15, "type": "big-small", "prompt": "Покажи большой!", "item": "train", "correct": "big" },
+  { "id": 16, "type": "big-small", "prompt": "Покажи маленький!", "item": "heart", "correct": "small" },
+  { "id": 17, "type": "big-small", "prompt": "Где большой?", "item": "fox", "correct": "big" },
+  { "id": 18, "type": "big-small", "prompt": "Где маленький?", "item": "grapes", "correct": "small" },
+  { "id": 19, "type": "big-small", "prompt": "Где большой?", "item": "robot", "correct": "big" },
+  { "id": 20, "type": "big-small", "prompt": "Где маленький?", "item": "rabbit", "correct": "small" }
+]

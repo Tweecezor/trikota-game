@@ -1,0 +1,22 @@
+[
+  { "id": 1, "type": "find-animal", "prompt": "Найди кошечку!", "category": "animals", "options": ["cat", "dog", "duck"], "correct": "cat" },
+  { "id": 2, "type": "find-animal", "prompt": "Где собачка?", "category": "animals", "options": ["dog", "cat", "frog"], "correct": "dog" },
+  { "id": 3, "type": "find-animal", "prompt": "Найди коровку!", "category": "animals", "options": ["cow", "pig", "horse"], "correct": "cow" },
+  { "id": 4, "type": "find-animal", "prompt": "Где свинку?", "category": "animals", "options": ["pig", "cow", "sheep"], "correct": "pig" },
+  { "id": 5, "type": "find-animal", "prompt": "Найди уточку!", "category": "animals", "options": ["duck", "bird", "frog"], "correct": "duck" },
+  { "id": 6, "type": "find-animal", "prompt": "Где лягушку?", "category": "animals", "options": ["frog", "duck", "fox"], "correct": "frog" },
+  { "id": 7, "type": "find-animal", "prompt": "Найди мишку!", "category": "animals", "options": ["bear", "rabbit", "fox"], "correct": "bear" },
+  { "id": 8, "type": "find-animal", "prompt": "Где зайку?", "category": "animals", "options": ["rabbit", "bear", "cat"], "correct": "rabbit" },
+  { "id": 9, "type": "find-animal", "prompt": "Найди лису!", "category": "animals", "options": ["fox", "dog", "bear"], "correct": "fox" },
+  { "id": 10, "type": "find-animal", "prompt": "Где птичку?", "category": "animals", "options": ["bird", "duck", "frog"], "correct": "bird" },
+  { "id": 11, "type": "find-animal", "prompt": "Найди лошадку!", "category": "animals", "options": ["horse", "cow", "pig"], "correct": "horse" },
+  { "id": 12, "type": "find-animal", "prompt": "Где овечку?", "category": "animals", "options": ["sheep", "cow", "horse"], "correct": "sheep" },
+  { "id": 13, "type": "find-animal", "prompt": "Найди кошечку!", "category": "animals", "options": ["cat", "rabbit", "fox", "dog"], "correct": "cat" },
+  { "id": 14, "type": "find-animal", "prompt": "Где собачку?", "category": "animals", "options": ["dog", "cat", "horse", "cow"], "correct": "dog" },
+  { "id": 15, "type": "find-animal", "prompt": "Найди уточку!", "category": "animals", "options": ["duck", "bird", "frog", "pig"], "correct": "duck" },
+  { "id": 16, "type": "find-animal", "prompt": "Где мишку?", "category": "animals", "options": ["bear", "fox", "rabbit", "cat"], "correct": "bear" },
+  { "id": 17, "type": "find-animal", "prompt": "Найди лягушку!", "category": "animals", "options": ["frog", "duck", "bird", "fox"], "correct": "frog" },
+  { "id": 18, "type": "find-animal", "prompt": "Где лошадку?", "category": "animals", "options": ["horse", "cow", "sheep", "pig"], "correct": "horse" },
+  { "id": 19, "type": "find-animal", "prompt": "Найди зайку!", "category": "animals", "options": ["rabbit", "bear", "fox", "cat"], "correct": "rabbit" },
+  { "id": 20, "type": "find-animal", "prompt": "Где овечку?", "category": "animals", "options": ["sheep", "pig", "cow", "horse"], "correct": "sheep" }
+]

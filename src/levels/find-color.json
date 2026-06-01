@@ -1,0 +1,22 @@
+[
+  { "id": 1, "type": "find-color", "prompt": "Где красный цвет?", "category": "colors", "options": ["red", "blue", "yellow"], "correct": "red" },
+  { "id": 2, "type": "find-color", "prompt": "Найди синий!", "category": "colors", "options": ["blue", "green", "red"], "correct": "blue" },
+  { "id": 3, "type": "find-color", "prompt": "Где жёлтый?", "category": "colors", "options": ["yellow", "red", "green"], "correct": "yellow" },
+  { "id": 4, "type": "find-color", "prompt": "Найди зелёный!", "category": "colors", "options": ["green", "blue", "orange"], "correct": "green" },
+  { "id": 5, "type": "find-color", "prompt": "Где оранжевый?", "category": "colors", "options": ["orange", "purple", "red"], "correct": "orange" },
+  { "id": 6, "type": "find-color", "prompt": "Найди фиолетовый!", "category": "colors", "options": ["purple", "pink", "blue"], "correct": "purple" },
+  { "id": 7, "type": "find-color", "prompt": "Где розовый?", "category": "colors", "options": ["pink", "red", "yellow"], "correct": "pink" },
+  { "id": 8, "type": "find-color", "prompt": "Найди коричневый!", "category": "colors", "options": ["brown", "green", "orange"], "correct": "brown" },
+  { "id": 9, "type": "find-color", "prompt": "Где голубой?", "category": "colors", "options": ["lightblue", "blue", "white"], "correct": "lightblue" },
+  { "id": 10, "type": "find-color", "prompt": "Найди белый!", "category": "colors", "options": ["white", "black", "yellow"], "correct": "white" },
+  { "id": 11, "type": "find-color", "prompt": "Где чёрный?", "category": "colors", "options": ["black", "white", "blue"], "correct": "black" },
+  { "id": 12, "type": "find-color", "prompt": "Найди красный!", "category": "colors", "options": ["red", "pink", "orange", "purple"], "correct": "red" },
+  { "id": 13, "type": "find-color", "prompt": "Где зелёный?", "category": "colors", "options": ["green", "yellow", "lightblue", "blue"], "correct": "green" },
+  { "id": 14, "type": "find-color", "prompt": "Найди жёлтый!", "category": "colors", "options": ["yellow", "orange", "white", "green"], "correct": "yellow" },
+  { "id": 15, "type": "find-color", "prompt": "Где синий?", "category": "colors", "options": ["blue", "lightblue", "purple", "green"], "correct": "blue" },
+  { "id": 16, "type": "find-color", "prompt": "Найди розовый!", "category": "colors", "options": ["pink", "purple", "red", "white"], "correct": "pink" },
+  { "id": 17, "type": "find-color", "prompt": "Где оранжевый?", "category": "colors", "options": ["orange", "yellow", "red", "brown"], "correct": "orange" },
+  { "id": 18, "type": "find-color", "prompt": "Найди фиолетовый!", "category": "colors", "options": ["purple", "blue", "pink", "black"], "correct": "purple" },
+  { "id": 19, "type": "find-color", "prompt": "Где зелёный?", "category": "colors", "options": ["green", "blue", "red", "yellow"], "correct": "green" },
+  { "id": 20, "type": "find-color", "prompt": "Найди красный!", "category": "colors", "options": ["red", "green", "blue", "yellow"], "correct": "red" }
+]

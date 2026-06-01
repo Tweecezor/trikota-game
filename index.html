@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- maximum-scale + user-scalable=no: дети случайно не «зумят» интерфейс; viewport-fit=cover — под «чёлки» iPhone -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#FFD23F" />
+    <meta name="description" content="Три Кота — развивающие мини-игры для детей 2–4 лет" />
+
+    <!-- iOS standalone -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Три Кота" />
+    <!-- Android standalone -->
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <title>Три Кота — Развивайка</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>Для игры включите JavaScript 🙂</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

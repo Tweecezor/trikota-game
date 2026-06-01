@@ -1,0 +1,22 @@
+[
+  { "id": 1, "type": "who-is-this", "prompt": "Где Коржик?", "category": "characters", "options": ["korzhik", "kompot", "karamelka"], "correct": "korzhik" },
+  { "id": 2, "type": "who-is-this", "prompt": "Где Компот?", "category": "characters", "options": ["kompot", "korzhik", "karamelka"], "correct": "kompot" },
+  { "id": 3, "type": "who-is-this", "prompt": "Где Карамелька?", "category": "characters", "options": ["karamelka", "korzhik", "kompot"], "correct": "karamelka" },
+  { "id": 4, "type": "who-is-this", "prompt": "Где мама?", "category": "characters", "options": ["mama", "papa", "korzhik"], "correct": "mama" },
+  { "id": 5, "type": "who-is-this", "prompt": "Где папа?", "category": "characters", "options": ["papa", "mama", "kompot"], "correct": "papa" },
+  { "id": 6, "type": "who-is-this", "prompt": "Где Сажик?", "category": "characters", "options": ["sazhik", "lapochka", "nudik"], "correct": "sazhik" },
+  { "id": 7, "type": "who-is-this", "prompt": "Где Лапочка?", "category": "characters", "options": ["lapochka", "sazhik", "karamelka"], "correct": "lapochka" },
+  { "id": 8, "type": "who-is-this", "prompt": "Где Нудик?", "category": "characters", "options": ["nudik", "sazhik", "lapochka"], "correct": "nudik" },
+  { "id": 9, "type": "who-is-this", "prompt": "Где Коржик?", "category": "characters", "options": ["korzhik", "mama", "papa"], "correct": "korzhik" },
+  { "id": 10, "type": "who-is-this", "prompt": "Где Карамелька?", "category": "characters", "options": ["karamelka", "lapochka", "mama"], "correct": "karamelka" },
+  { "id": 11, "type": "who-is-this", "prompt": "Где Компот?", "category": "characters", "options": ["kompot", "papa", "sazhik"], "correct": "kompot" },
+  { "id": 12, "type": "who-is-this", "prompt": "Где мама?", "category": "characters", "options": ["mama", "karamelka", "lapochka"], "correct": "mama" },
+  { "id": 13, "type": "who-is-this", "prompt": "Где Коржик?", "category": "characters", "options": ["korzhik", "kompot", "karamelka", "papa"], "correct": "korzhik" },
+  { "id": 14, "type": "who-is-this", "prompt": "Где Компот?", "category": "characters", "options": ["kompot", "korzhik", "mama", "nudik"], "correct": "kompot" },
+  { "id": 15, "type": "who-is-this", "prompt": "Где Карамелька?", "category": "characters", "options": ["karamelka", "lapochka", "korzhik", "kompot"], "correct": "karamelka" },
+  { "id": 16, "type": "who-is-this", "prompt": "Где папа?", "category": "characters", "options": ["papa", "mama", "korzhik", "sazhik"], "correct": "papa" },
+  { "id": 17, "type": "who-is-this", "prompt": "Где Сажик?", "category": "characters", "options": ["sazhik", "nudik", "lapochka", "kompot"], "correct": "sazhik" },
+  { "id": 18, "type": "who-is-this", "prompt": "Где Лапочка?", "category": "characters", "options": ["lapochka", "karamelka", "mama", "nudik"], "correct": "lapochka" },
+  { "id": 19, "type": "who-is-this", "prompt": "Где Нудик?", "category": "characters", "options": ["nudik", "sazhik", "korzhik", "papa"], "correct": "nudik" },
+  { "id": 20, "type": "who-is-this", "prompt": "Где мама?", "category": "characters", "options": ["mama", "papa", "karamelka", "kompot"], "correct": "mama" }
+]

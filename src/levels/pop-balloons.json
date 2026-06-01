@@ -1,0 +1,22 @@
+[
+  { "id": 1, "type": "pop-balloons", "prompt": "Лопни все шарики!", "count": 5, "colors": ["red", "yellow", "blue"], "goal": 5 },
+  { "id": 2, "type": "pop-balloons", "prompt": "Лопай шарики пальчиком!", "count": 6, "colors": ["red", "green", "blue", "pink"], "goal": 6 },
+  { "id": 3, "type": "pop-balloons", "prompt": "Лопни шарики!", "count": 6, "colors": ["orange", "purple", "green"], "goal": 6 },
+  { "id": 4, "type": "pop-balloons", "prompt": "Поймай и лопни шарики!", "count": 7, "colors": ["red", "yellow", "blue", "green"], "goal": 7 },
+  { "id": 5, "type": "pop-balloons", "prompt": "Лопай шарики!", "count": 8, "colors": ["pink", "purple", "lightblue", "yellow"], "goal": 8 },
+  { "id": 6, "type": "pop-balloons", "prompt": "Лопни красные шарики!", "count": 8, "colors": ["red", "blue", "green", "yellow"], "targetColor": "red", "goal": 4 },
+  { "id": 7, "type": "pop-balloons", "prompt": "Лопни синие шарики!", "count": 8, "colors": ["blue", "red", "yellow", "green"], "targetColor": "blue", "goal": 4 },
+  { "id": 8, "type": "pop-balloons", "prompt": "Лопни жёлтые шарики!", "count": 9, "colors": ["yellow", "red", "green", "purple"], "targetColor": "yellow", "goal": 4 },
+  { "id": 9, "type": "pop-balloons", "prompt": "Лопни зелёные шарики!", "count": 9, "colors": ["green", "blue", "pink", "orange"], "targetColor": "green", "goal": 4 },
+  { "id": 10, "type": "pop-balloons", "prompt": "Лопай все шарики!", "count": 9, "colors": ["red", "orange", "yellow", "green", "blue"], "goal": 9 },
+  { "id": 11, "type": "pop-balloons", "prompt": "Лопни розовые шарики!", "count": 9, "colors": ["pink", "blue", "green", "yellow"], "targetColor": "pink", "goal": 5 },
+  { "id": 12, "type": "pop-balloons", "prompt": "Лопни оранжевые шарики!", "count": 10, "colors": ["orange", "red", "blue", "green"], "targetColor": "orange", "goal": 5 },
+  { "id": 13, "type": "pop-balloons", "prompt": "Лопни фиолетовые шарики!", "count": 10, "colors": ["purple", "yellow", "green", "blue"], "targetColor": "purple", "goal": 5 },
+  { "id": 14, "type": "pop-balloons", "prompt": "Лопай все шарики!", "count": 10, "colors": ["red", "yellow", "blue", "green", "pink", "purple"], "goal": 10 },
+  { "id": 15, "type": "pop-balloons", "prompt": "Лопни голубые шарики!", "count": 10, "colors": ["lightblue", "red", "yellow", "green"], "targetColor": "lightblue", "goal": 5 },
+  { "id": 16, "type": "pop-balloons", "prompt": "Лопни красные шарики!", "count": 11, "colors": ["red", "green", "blue", "purple", "yellow"], "targetColor": "red", "goal": 6 },
+  { "id": 17, "type": "pop-balloons", "prompt": "Лопни зелёные шарики!", "count": 11, "colors": ["green", "red", "blue", "orange"], "targetColor": "green", "goal": 6 },
+  { "id": 18, "type": "pop-balloons", "prompt": "Лопай все шарики!", "count": 11, "colors": ["red", "orange", "yellow", "green", "blue", "purple"], "goal": 11 },
+  { "id": 19, "type": "pop-balloons", "prompt": "Лопни жёлтые шарики!", "count": 12, "colors": ["yellow", "red", "blue", "green", "pink"], "targetColor": "yellow", "goal": 6 },
+  { "id": 20, "type": "pop-balloons", "prompt": "Лопай все шарики!", "count": 12, "colors": ["red", "orange", "yellow", "green", "blue", "purple", "pink"], "goal": 12 }
+]

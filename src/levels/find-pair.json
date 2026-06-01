@@ -1,0 +1,22 @@
+[
+  { "id": 1, "type": "find-pair", "prompt": "Найди одинаковые картинки!", "cards": ["apple", "apple", "banana", "banana", "cat", "cat"] },
+  { "id": 2, "type": "find-pair", "prompt": "Найди пары!", "cards": ["dog", "dog", "ball", "ball", "sun", "sun"] },
+  { "id": 3, "type": "find-pair", "prompt": "Открой две одинаковые!", "cards": ["car", "car", "duck", "duck", "star", "star"] },
+  { "id": 4, "type": "find-pair", "prompt": "Найди пары!", "cards": ["apple", "apple", "banana", "banana", "cat", "cat", "dog", "dog"] },
+  { "id": 5, "type": "find-pair", "prompt": "Найди одинаковые картинки!", "cards": ["ball", "ball", "car", "car", "sun", "sun", "star", "star"] },
+  { "id": 6, "type": "find-pair", "prompt": "Найди пары зверят!", "cards": ["frog", "frog", "bird", "bird", "pig", "pig", "cow", "cow"] },
+  { "id": 7, "type": "find-pair", "prompt": "Найди пары игрушек!", "cards": ["teddy", "teddy", "train", "train", "robot", "robot", "doll", "doll"] },
+  { "id": 8, "type": "find-pair", "prompt": "Найди одинаковые!", "cards": ["cup", "cup", "book", "book", "key", "key", "clock", "clock"] },
+  { "id": 9, "type": "find-pair", "prompt": "Найди пары фруктов!", "cards": ["apple", "apple", "banana", "banana", "grapes", "grapes", "orange", "orange", "strawberry", "strawberry"] },
+  { "id": 10, "type": "find-pair", "prompt": "Найди пары зверят!", "cards": ["cat", "cat", "dog", "dog", "duck", "duck", "frog", "frog", "bird", "bird"] },
+  { "id": 11, "type": "find-pair", "prompt": "Найди пары!", "cards": ["ball", "ball", "car", "car", "train", "train", "robot", "robot", "teddy", "teddy"] },
+  { "id": 12, "type": "find-pair", "prompt": "Найди одинаковые картинки!", "cards": ["sun", "sun", "star", "star", "flower", "flower", "heart", "heart", "house", "house"] },
+  { "id": 13, "type": "find-pair", "prompt": "Найди пары зверят!", "cards": ["bear", "bear", "rabbit", "rabbit", "fox", "fox", "pig", "pig", "cow", "cow"] },
+  { "id": 14, "type": "find-pair", "prompt": "Найди пары фруктов!", "cards": ["apple", "apple", "banana", "banana", "grapes", "grapes", "orange", "orange", "cherry", "cherry", "lemon", "lemon"] },
+  { "id": 15, "type": "find-pair", "prompt": "Найди пары зверят!", "cards": ["cat", "cat", "dog", "dog", "duck", "duck", "frog", "frog", "bird", "bird", "horse", "horse"] },
+  { "id": 16, "type": "find-pair", "prompt": "Найди пары игрушек!", "cards": ["ball", "ball", "car", "car", "train", "train", "robot", "robot", "teddy", "teddy", "drum", "drum"] },
+  { "id": 17, "type": "find-pair", "prompt": "Найди одинаковые картинки!", "cards": ["sun", "sun", "star", "star", "flower", "flower", "heart", "heart", "house", "house", "umbrella", "umbrella"] },
+  { "id": 18, "type": "find-pair", "prompt": "Найди пары зверят!", "cards": ["bear", "bear", "rabbit", "rabbit", "fox", "fox", "sheep", "sheep", "pig", "pig", "cow", "cow"] },
+  { "id": 19, "type": "find-pair", "prompt": "Найди пары фруктов!", "cards": ["apple", "apple", "strawberry", "strawberry", "watermelon", "watermelon", "peach", "peach", "pear", "pear", "pineapple", "pineapple"] },
+  { "id": 20, "type": "find-pair", "prompt": "Найди пары фигур!", "cards": ["circle", "circle", "square", "square", "triangle", "triangle", "heart", "heart", "star", "star", "flower", "flower"] }
+]
