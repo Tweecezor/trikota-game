@@ -9,6 +9,7 @@ import { getCharacter } from '@/config/characters.config'
  */
 
 // import.meta.glob требует строковый литерал пути (без alias).
+// Авто-обнаружение ассетов: положи PNG в src/assets/** — подхватится при пересборке.
 const FILES = import.meta.glob('../assets/**/*.{png,webp,jpg,jpeg,svg}', {
   eager: true,
   query: '?url',
